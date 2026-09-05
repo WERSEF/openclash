@@ -16,3 +16,4 @@ payload:
   - DOMAIN-SUFFIX,thetvdb.com
   - DOMAIN-SUFFIX,tvdb.com
   - DOMAIN-SUFFIX,trakt.tv
+  - DOMAIN-SUFFIX,greasyfork.org
