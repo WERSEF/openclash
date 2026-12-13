@@ -17,3 +17,4 @@ payload:
   - DOMAIN-SUFFIX,tvdb.com
   - DOMAIN-SUFFIX,trakt.tv
   - DOMAIN-SUFFIX,greasyfork.org
+  - DOMAIN-SUFFIX, bbs.hassbian.com
